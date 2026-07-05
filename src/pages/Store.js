@@ -8,7 +8,7 @@ function Store({ onAddToCart, onPlaceOrder, onToggleWishlist, wishlist }) {
   const [products, setProducts] = useState([]);
 
 useEffect(() => {
-  fetch('http://localhost:5000/api/products')
+    fetch('https://cashew-store-server.onrender.com/api/products')
     .then(res => res.json())
     .then(data => setProducts(data))
     .catch(err => console.error('Error fetching products:', err));
